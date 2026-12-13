@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="t d">
+  <title id="t">Zero-API, Zero-Token Discord Channel &amp; DM Archiver</title>
+  <desc id="d">Captures visible messages directly from Discord Web as you scroll, redacts secrets locally, and exports Markdown or offline HTML.</desc>
+  <defs>
+    <pattern id="g-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-width="0.65" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="248" rx="12" fill="#f6f8fa"/>
+  <rect width="1200" height="248" rx="12" fill="url(#g-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="246.5" rx="11.25" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0969da" letter-spacing="1.2">DISCORD DOM SCROLL CAPTURE · v2.0.1</text>
+  <text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.4">Zero-API, Zero-Token Discord Channel &amp; DM Archiver</text>
+  <text x="40" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#59636e">Captures visible messages directly from Discord Web as you scroll, redacts secrets locally, and exports Markdown or offline HTML.</text>
+  
+  <g transform="translate(40.0, 116)">
+    <rect x="0" y="0" width="259.0" height="104" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="259.0" height="4" rx="2" fill="#0969da"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0969da">01 · ZERO API</text>
+    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Live DOM Only</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">@grant none; zero fetch,</text>
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">tokens, or bot accounts.</text>
+  </g>
+  <line x1="304.0" y1="168" x2="321.0" y2="168" stroke="#0969da" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="321.0,163 328.0,168 321.0,173" fill="#0969da"/>
+  <g transform="translate(327.0, 116)">
+    <rect x="0" y="0" width="259.0" height="104" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="259.0" height="4" rx="2" fill="#1a7f37"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1a7f37">02 · CAPTURE</text>
+    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Scroll HUD Panel</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">Pause/Resume, IndexedDB</text>
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">link cache &amp; live count.</text>
+  </g>
+  <line x1="591.0" y1="168" x2="608.0" y2="168" stroke="#0969da" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="608.0,163 615.0,168 608.0,173" fill="#0969da"/>
+  <g transform="translate(614.0, 116)">
+    <rect x="0" y="0" width="259.0" height="104" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="259.0" height="4" rx="2" fill="#9a6700"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9a6700">03 · REDACT</text>
+    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Local Secret Mask</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">Strips API keys, JWTs,</text>
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">webhooks &amp; private keys.</text>
+  </g>
+  <line x1="878.0" y1="168" x2="895.0" y2="168" stroke="#0969da" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="895.0,163 902.0,168 895.0,173" fill="#0969da"/>
+  <g transform="translate(901.0, 116)">
+    <rect x="0" y="0" width="259.0" height="104" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="0" y="0" width="259.0" height="4" rx="2" fill="#8250df"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8250df">04 · EXPORT</text>
+    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#1f2328">MD + Offline HTML</text>
+    <text x="16" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">AI-ready Markdown +</text>
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#59636e">searchable Discord reader.</text>
+  </g>
+</svg>
