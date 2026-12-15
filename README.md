@@ -24,7 +24,7 @@ Archive any Discord Web channel or DM without bots, tokens, or API calls. This b
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 2. Open the raw script link for 1-click install:
-   - **[Install Discord DOM Scroll Capture (`v2.0.1`)](https://raw.githubusercontent.com/kalgsto/discord-dom-capture/main/discord-dom-capture.user.js)**
+   - **[Install Discord DOM Scroll Capture (`v2.0.1`)](https://raw.githubusercontent.com/RealFearTheReaper/discord-dom-capture/main/discord-dom-capture.user.js)**
 3. Reload Discord Web (`discord.com`, `ptb.discord.com`, or `canary.discord.com`).
 
 ## Usage

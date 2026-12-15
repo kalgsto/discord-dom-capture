@@ -4,10 +4,10 @@
 // @version      2.0.1
 // @description  Captures visible Discord DM and server messages from the live DOM as you scroll (zero API calls, no tokens) and exports AI-ready Markdown or true-to-Discord offline HTML.
 // @author       FearTheReaper
-// @homepageURL  https://github.com/kalgsto/discord-dom-capture
-// @supportURL   https://github.com/kalgsto/discord-dom-capture/issues
-// @downloadURL  https://raw.githubusercontent.com/kalgsto/discord-dom-capture/main/discord-dom-capture.user.js
-// @updateURL    https://raw.githubusercontent.com/kalgsto/discord-dom-capture/main/discord-dom-capture.user.js
+// @homepageURL  https://github.com/RealFearTheReaper/discord-dom-capture
+// @supportURL   https://github.com/RealFearTheReaper/discord-dom-capture/issues
+// @downloadURL  https://raw.githubusercontent.com/RealFearTheReaper/discord-dom-capture/main/discord-dom-capture.user.js
+// @updateURL    https://raw.githubusercontent.com/RealFearTheReaper/discord-dom-capture/main/discord-dom-capture.user.js
 // @license      MIT
 // @match        https://discord.com/channels/*
 // @match        https://ptb.discord.com/channels/*
